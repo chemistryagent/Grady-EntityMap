@@ -1,0 +1,302 @@
+{
+"version": "1.0",
+"schema": "https://entitymap.org/spec/v1.0",
+"publisher": {
+"name": "Grady Health",
+"url": "https://www.gradyhealth.org"
+},
+"generated": "2026-06-23T00:00:00Z",
+"profile": "core",
+"verificationStatus": "self-declared",
+
+"entities": [
+
+```
+{
+  "entityId": "org_001",
+  "@type": "Organization",
+  "name": "Grady Health",
+  "alternateName": [
+    "Grady Health System"
+  ],
+  "description": "Academic healthcare system providing primary care, specialty care, trauma services, emergency medicine, and advanced clinical treatment throughout metropolitan Atlanta.",
+
+  "relations": [
+    {
+      "predicate": "OPERATES",
+      "targetId": "fac_001",
+      "targetName": "Grady Memorial Hospital"
+    },
+    {
+      "predicate": "OFFERS",
+      "targetId": "svc_001",
+      "targetName": "Trauma & Emergency Care"
+    },
+    {
+      "predicate": "OFFERS",
+      "targetId": "svc_002",
+      "targetName": "Cancer Care"
+    },
+    {
+      "predicate": "OFFERS",
+      "targetId": "svc_003",
+      "targetName": "Stroke & Neurosciences"
+    }
+  ],
+
+  "hasChunks": [
+    {
+      "chunkId": "c001",
+      "text": "Grady provides comprehensive healthcare services including trauma, primary care, cancer care, heart and vascular services, rehabilitation, and specialty medicine.",
+      "sourceUrl": "https://www.gradyhealth.org/services/",
+      "pageTitle": "Medical Services",
+      "publisher": "Grady Health",
+      "contentType": "definition"
+    }
+  ]
+},
+
+{
+  "entityId": "fac_001",
+  "@type": "Hospital",
+  "name": "Grady Memorial Hospital",
+  "description": "Major academic medical center located in Atlanta, Georgia serving patients across the southeastern United States."
+},
+
+{
+  "entityId": "coe_001",
+  "@type": "CenterOfExcellence",
+  "name": "Marcus Trauma Center",
+
+  "description": "Level 1 trauma center providing emergency and trauma care for critically injured patients.",
+
+  "relations": [
+    {
+      "predicate": "TREATS",
+      "targetId": "cond_001",
+      "targetName": "Traumatic Injury"
+    },
+
+    {
+      "predicate": "PART_OF",
+      "targetId": "fac_001",
+      "targetName": "Grady Memorial Hospital"
+    }
+  ],
+
+  "hasChunks": [
+    {
+      "chunkId": "c002",
+      "text": "The Marcus Trauma Center is Atlanta's only ACS-verified Level 1 Trauma Center and one of the busiest trauma centers in the nation.",
+      "sourceUrl": "https://www.gradyhealth.org/services/trauma-and-er/",
+      "pageTitle": "Trauma & Emergency",
+      "publisher": "Grady Health",
+      "contentType": "definition"
+    }
+  ]
+},
+
+{
+  "entityId": "coe_002",
+  "@type": "CenterOfExcellence",
+  "name": "Walter L. Ingram Burn Center",
+
+  "description": "Specialized burn treatment center providing advanced care for adults and children with severe burn injuries.",
+
+  "relations": [
+    {
+      "predicate": "TREATS",
+      "targetId": "cond_002",
+      "targetName": "Burn Injury"
+    },
+
+    {
+      "predicate": "SUPPORTED_BY",
+      "targetId": "coe_001",
+      "targetName": "Marcus Trauma Center"
+    }
+  ],
+
+  "hasChunks": [
+    {
+      "chunkId": "c003",
+      "text": "The Burn Center provides comprehensive burn care and is Georgia's only burn center supported by a Level 1 Trauma Center.",
+      "sourceUrl": "https://www.gradyhealth.org/services/burn-center/",
+      "pageTitle": "Burn Center",
+      "publisher": "Grady Health",
+      "contentType": "definition"
+    }
+  ]
+},
+
+{
+  "entityId": "svc_001",
+  "@type": "MedicalService",
+  "name": "Trauma & Emergency Care",
+
+  "relations": [
+    {
+      "predicate": "TREATS",
+      "targetId": "cond_001",
+      "targetName": "Traumatic Injury"
+    }
+  ]
+},
+
+{
+  "entityId": "svc_002",
+  "@type": "MedicalService",
+  "name": "Cancer Care",
+
+  "relations": [
+    {
+      "predicate": "TREATS",
+      "targetId": "cond_003",
+      "targetName": "Cancer"
+    }
+  ],
+
+  "hasChunks": [
+    {
+      "chunkId": "c004",
+      "text": "Cancer services include diagnosis, treatment, survivorship support, navigation, and access to advanced therapies.",
+      "sourceUrl": "https://www.gradyhealth.org/services/cancer-care/",
+      "pageTitle": "Cancer Care",
+      "publisher": "Grady Health",
+      "contentType": "definition"
+    }
+  ]
+},
+
+{
+  "entityId": "svc_003",
+  "@type": "MedicalService",
+  "name": "Stroke & Neurosciences",
+
+  "relations": [
+    {
+      "predicate": "TREATS",
+      "targetId": "cond_004",
+      "targetName": "Stroke"
+    },
+
+    {
+      "predicate": "TREATS",
+      "targetId": "cond_005",
+      "targetName": "Neurological Disorders"
+    }
+  ]
+},
+
+{
+  "entityId": "svc_004",
+  "@type": "MedicalService",
+  "name": "Heart & Vascular Care"
+},
+
+{
+  "entityId": "svc_005",
+  "@type": "MedicalService",
+  "name": "Behavioral Health"
+},
+
+{
+  "entityId": "svc_006",
+  "@type": "MedicalService",
+  "name": "HIV/AIDS Care"
+},
+
+{
+  "entityId": "svc_007",
+  "@type": "MedicalService",
+  "name": "Women's Health"
+},
+
+{
+  "entityId": "svc_008",
+  "@type": "MedicalService",
+  "name": "Primary Care"
+},
+
+{
+  "entityId": "svc_009",
+  "@type": "MedicalService",
+  "name": "Rehabilitation Services"
+},
+
+{
+  "entityId": "cond_001",
+  "@type": "MedicalCondition",
+  "name": "Traumatic Injury"
+},
+
+{
+  "entityId": "cond_002",
+  "@type": "MedicalCondition",
+  "name": "Burn Injury"
+},
+
+{
+  "entityId": "cond_003",
+  "@type": "MedicalCondition",
+  "name": "Cancer"
+},
+
+{
+  "entityId": "cond_004",
+  "@type": "MedicalCondition",
+  "name": "Stroke"
+},
+
+{
+  "entityId": "cond_005",
+  "@type": "MedicalCondition",
+  "name": "Neurological Disorders"
+},
+
+{
+  "entityId": "tax_001",
+  "@type": "Taxonomy",
+  "name": "Specialty Care Services",
+
+  "relations": [
+    {
+      "predicate": "COVERS",
+      "targetId": "svc_002",
+      "targetName": "Cancer Care"
+    },
+    {
+      "predicate": "COVERS",
+      "targetId": "svc_003",
+      "targetName": "Stroke & Neurosciences"
+    },
+    {
+      "predicate": "COVERS",
+      "targetId": "svc_004",
+      "targetName": "Heart & Vascular Care"
+    },
+    {
+      "predicate": "COVERS",
+      "targetId": "svc_005",
+      "targetName": "Behavioral Health"
+    }
+  ]
+},
+
+{
+  "entityId": "place_001",
+  "@type": "Place",
+  "name": "Atlanta, Georgia",
+
+  "relations": [
+    {
+      "predicate": "HOSTS",
+      "targetId": "fac_001",
+      "targetName": "Grady Memorial Hospital"
+    }
+  ]
+}
+```
+
+]
+}
